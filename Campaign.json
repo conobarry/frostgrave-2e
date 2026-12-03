@@ -653,6 +653,7 @@
               {
                 "name": "Spell Improvement",
                 "id": "e14e-dc0c-e0d5-01de",
+                "collective": true,
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
@@ -674,7 +675,27 @@
                   {"name": "Wizard Experience", "typeId": "a92e-f1c9-6aa7-8c9b", "value": 0},
                   {"name": "Wizard Level", "typeId": "9ea2-3385-d4da-a8b3", "value": 1}
                 ],
-                "modifiers": [{"affects": "self.entries.associations.profiles.Spell", "field": "58ac-2774-9f17-eabf", "type": "decrement", "value": 1}]
+                "modifiers": [
+                  {
+                    "affects": "self.entries.recursive.associations.profiles.Spell",
+                    "field": "58ac-2774-9f17-eabf",
+                    "type": "decrement",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "e14e-dc0c-e0d5-01de",
+                        "childName": "Spell Improvement",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
