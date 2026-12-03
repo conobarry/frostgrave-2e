@@ -7837,6 +7837,168 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Bone Dart",
+        "id": "1add-c731-bc47-1046",
+        "comment": "Necromancer",
+        "hidden": false,
+        "typeId": "887f-afd0-0d61-f14b",
+        "typeName": "Spell",
+        "characteristics": [
+          {"name": "School", "$text": "Necromancer", "typeId": "a306-e756-4210-68eb"},
+          {"name": "Casting Number", "$text": "10 / 12", "typeId": "58ac-2774-9f17-eabf"},
+          {"name": "Category", "$text": "Line of Sight", "typeId": "8812-f09a-8aef-84dc"},
+          {
+            "name": "Description",
+            "$text": "This spell fires a small, sharp shard of bone. The spellcaster makes a +5 shooting attack against any figure within line of sight and 12”. This does not count as a magic attack.",
+            "typeId": "3908-0411-0ad8-8f19"
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Aligned",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 2,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "81dc-342f-c6c4-ece6",
+                    "childName": "Chronomancer",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7f4c-5614-9dbe-5398",
+                    "childName": "Summoner",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fffb-c3c3-7fbd-4092",
+                    "childName": "Witch",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "comment": "Apprentice",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "8fff-2d5e-cbae-f80c",
+                "childName": "Apprentice",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "comment": "Neutral",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 4,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b1d0-ff36-b47b-f18a",
+                    "childName": "Enchanter",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "06e5-e242-4624-09eb",
+                    "childName": "Illusionist",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b3e9-4955-6fe5-aecf",
+                    "childName": "Elementalist",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "49f1-b367-9ea6-10b8",
+                    "childName": "Sigilist",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4ebb-d6e2-fb24-f65e",
+                    "childName": "Soothsayer",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "comment": "Opposed",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 6,
+            "conditions": [
+              {
+                "childId": "8484-471a-ec04-0826",
+                "childName": "Thaumaturge",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedRules": [
@@ -9361,6 +9523,14 @@
             "import": true,
             "type": "upgrade",
             "infoLinks": [{"name": "Steal Health", "id": "b905-376f-b26c-218a", "hidden": false, "targetId": "4cef-40ca-06a9-5d93", "type": "profile"}]
+          },
+          {
+            "name": "Bone Dart",
+            "id": "221d-7e30-58ae-f6ff",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Bone Dart", "id": "c9d4-e330-eff4-98bb", "hidden": false, "targetId": "1add-c731-bc47-1046", "type": "profile"}]
           }
         ]
       },
