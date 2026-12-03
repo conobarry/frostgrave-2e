@@ -383,6 +383,7 @@
           {"name": "Soldier", "id": "27f8-f9a7-cdc9-053c", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 75}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "dd34-d2ca-38cc-10b7", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Apothecary", "id": "6b0a-4989-f617-c8c6", "hidden": false, "targetId": "4290-4dd8-0ed4-1332", "type": "profile"},
           {"name": "Staff", "id": "b4b6-b768-6e99-e64e", "hidden": false, "targetId": "8436-097b-861a-27e9", "type": "profile"},
@@ -401,6 +402,7 @@
           {"name": "Soldier", "id": "4dcd-2d2e-3884-fc23", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 75}],
+        "entryLinks": [{"name": "Equipment", "id": "82a9-a8d0-b194-37f0", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Archer", "id": "e21a-3669-4624-e3c5", "hidden": false, "targetId": "5a6c-85ca-64d2-269d", "type": "profile"},
           {"name": "Bow", "id": "9493-6dbe-dbfb-23d4", "hidden": false, "targetId": "3b15-3de2-c008-2b1a", "type": "profile"},
@@ -420,6 +422,7 @@
           {"name": "Soldier", "id": "5bbd-6b19-a180-b163", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 125}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "56a5-be0c-3193-4554", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Barbarian", "id": "eee1-2d2b-9351-2453", "hidden": false, "targetId": "304d-8de5-9779-d0a7", "type": "profile"},
           {"name": "Two-Handed Weapon", "id": "bbd4-e40e-0119-57d8", "hidden": false, "targetId": "e8c0-7d93-006a-2cf7", "type": "profile"},
@@ -437,6 +440,7 @@
           {"name": "Soldier", "id": "dbb0-8114-2d7c-48d4", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 50}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "776e-d90f-1c92-11ff", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Infantryman", "id": "2f4b-f9bb-a780-c752", "hidden": false, "targetId": "0e2b-ec43-508c-a4ef", "type": "profile"},
           {"name": "Two-Handed Weapon", "id": "0e89-12d1-d680-5cea", "hidden": false, "targetId": "e8c0-7d93-006a-2cf7", "type": "profile"},
@@ -454,6 +458,7 @@
           {"name": "Soldier", "id": "8e09-6729-97bf-96db", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 125}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "2c6f-a440-9ffb-d9a6", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Knight", "id": "54c7-f48d-972a-cfc7", "hidden": false, "targetId": "885e-8113-9ff8-80c0", "type": "profile"},
           {"name": "Hand Weapon", "id": "ef56-e51e-6622-6c29", "hidden": false, "targetId": "86fa-403e-d2f1-33c1", "type": "profile"},
@@ -473,6 +478,7 @@
           {"name": "Soldier", "id": "abfa-0f2f-3059-a2fb", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 75}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "bf90-6643-f80f-d7f2", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Man-at-Arms", "id": "723a-f443-981a-45ef", "hidden": false, "targetId": "ae1f-9960-beae-e5c7", "type": "profile"},
           {"name": "Hand Weapon", "id": "5634-d15c-c67b-cc68", "hidden": false, "targetId": "86fa-403e-d2f1-33c1", "type": "profile"},
@@ -491,6 +497,7 @@
           {"name": "Soldier", "id": "af5e-d2e1-66a8-07a4", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 125}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "89cf-cf8d-1985-3be0", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Marksman", "id": "28f4-a75c-7a7d-978a", "hidden": false, "targetId": "5779-b8d6-b674-af5d", "type": "profile"},
           {"name": "Crossbow", "id": "1e2e-bc6a-53ea-9296", "hidden": false, "targetId": "6183-8005-a0ea-1ed5", "type": "profile"},
@@ -511,6 +518,7 @@
           {"name": "Soldier", "id": "f8b4-6914-991d-29d3", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 125}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "31e1-90e2-f75e-b138", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Ranger", "id": "7613-a0e9-7864-f174", "hidden": false, "targetId": "54df-e487-0713-d654", "type": "profile"},
           {"name": "Bow", "id": "9812-46b7-1221-327c", "hidden": false, "targetId": "3b15-3de2-c008-2b1a", "type": "profile"},
@@ -530,6 +538,7 @@
           {"name": "Soldier", "id": "ac1d-600d-48d0-1099", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 125}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "d04f-934d-5e36-0155", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Templar", "id": "9461-9cfc-b47e-5e8f", "hidden": false, "targetId": "663a-6f39-a8da-0564", "type": "profile"},
           {"name": "Two-Handed Weapon", "id": "b37f-4019-2e9e-da1a", "hidden": false, "targetId": "e8c0-7d93-006a-2cf7", "type": "profile"},
@@ -546,6 +555,7 @@
           {"name": "Standard Soldiers", "id": "b6cd-da21-4175-6e84", "hidden": false, "primary": true, "targetId": "f895-2e12-3952-75b8"},
           {"name": "Soldier", "id": "fd8d-840b-4716-9dea", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
+        "entryLinks": [{"name": "Equipment", "id": "e10b-3cbb-30c2-450c", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Dagger", "id": "6aee-0bc8-dd43-11a8", "hidden": false, "targetId": "6744-d3a4-60c1-5944", "type": "profile"},
           {"name": "Thief", "id": "6cdb-ce86-6e46-9fd4", "hidden": false, "targetId": "104b-7562-aa06-862b", "type": "profile"}
@@ -561,6 +571,7 @@
           {"name": "Standard Soldiers", "id": "1e13-aad1-4729-cb94", "hidden": false, "primary": true, "targetId": "f895-2e12-3952-75b8"},
           {"name": "Soldier", "id": "1bff-64c7-ecee-47cb", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
+        "entryLinks": [{"name": "Equipment", "id": "73de-9c8e-1eda-75b7", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Thug", "id": "a107-17c0-2177-f522", "hidden": false, "targetId": "da71-db93-3e45-ba68", "type": "profile"},
           {"name": "Hand Weapon", "id": "7732-9443-6329-b44b", "hidden": false, "targetId": "86fa-403e-d2f1-33c1", "type": "profile"}
@@ -577,6 +588,7 @@
           {"name": "Soldier", "id": "218c-5477-de7e-e94a", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 100}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "4976-b499-fa52-0afb", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Tracker", "id": "90c0-8297-6fe0-a055", "hidden": false, "targetId": "91bc-e0b5-c3ea-bb1e", "type": "profile"},
           {"name": "Staff", "id": "0a4c-8605-28fd-b624", "hidden": false, "targetId": "8436-097b-861a-27e9", "type": "profile"},
@@ -596,6 +608,7 @@
           {"name": "Soldier", "id": "e4ae-8025-6d24-eaf1", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 100}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "6642-55f2-e5c2-6243", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Treasure Hunter", "id": "b9ee-ab20-8c95-8e4f", "hidden": false, "targetId": "8a47-da96-2b9a-d1e3", "type": "profile"},
           {"name": "Hand Weapon", "id": "c20f-8d00-463e-ffe2", "hidden": false, "targetId": "86fa-403e-d2f1-33c1", "type": "profile"},
@@ -631,6 +644,7 @@
           {"name": "Soldier", "id": "b8d8-38c0-843e-2ab8", "hidden": false, "primary": false, "targetId": "ff56-8f5e-46b5-2369"}
         ],
         "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 75}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+        "entryLinks": [{"name": "Equipment", "id": "0aa2-cb3e-0a11-dcc6", "hidden": false, "import": true, "targetId": "d295-66a3-a20e-175f", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Crossbowman", "id": "64f7-f43b-0500-cf1f", "hidden": false, "targetId": "fb5e-4c53-6291-655b", "type": "profile"},
           {"name": "Crossbow", "id": "c39b-9342-7094-7a01", "hidden": false, "targetId": "6183-8005-a0ea-1ed5", "type": "profile"},

@@ -8953,6 +8953,7 @@
         "name": "Equipment",
         "id": "7a5e-6033-eeee-3f2c",
         "collapsible": true,
+        "comment": "Spellcasters",
         "hidden": false,
         "entryLinks": [
           {
@@ -8996,6 +8997,24 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "c57d-2fe6-f0c6-337d",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Lesser Potions",
+            "id": "6be4-88df-8340-2e41",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "169e-2929-f4e4-177a",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Greater Potions",
+            "id": "1cbd-83c0-8539-060b",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "4cfd-2a9f-5b2f-2455",
             "type": "selectionEntryGroup"
           }
         ]
@@ -10097,6 +10116,266 @@
             "type": "upgrade",
             "constraints": [{"id": "3f23-4348-725d-8214", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "infoLinks": [{"name": "Time Walk", "id": "da46-e579-eefc-97e9", "hidden": false, "targetId": "8a8e-54aa-6813-19cb", "type": "profile"}]
+          }
+        ]
+      },
+      {
+        "name": "Lesser Potions",
+        "id": "169e-2929-f4e4-177a",
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "Potion of Healing",
+            "id": "6754-f9af-0175-b01d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}],
+            "infoLinks": [{"name": "Potion of Healing", "id": "9716-a5eb-624f-ab52", "hidden": false, "targetId": "22ee-5e9b-f8ba-b7ac", "type": "profile"}]
+          },
+          {"name": "Potion of Strength", "id": "d1cf-0e46-d4fc-6eb7", "hidden": false, "import": true, "type": "upgrade"},
+          {
+            "name": "Potion of Toughness",
+            "id": "251a-03cc-f805-1d1d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Elixir of Speed",
+            "id": "43d7-f610-1bce-63d5",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Teleportation",
+            "id": "ce20-1562-35c0-3391",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Invisibility",
+            "id": "f8d6-6a07-5022-badb",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Philtre of Fury",
+            "id": "13cd-8ec5-ceb6-c5d7",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Explosive Cocktail",
+            "id": "341b-f16d-7e85-cf0a",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Elemental Absorption",
+            "id": "dccc-416d-1b46-7d06",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Cordial of Clearsight",
+            "id": "b645-8025-47d6-5d31",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Philtre of Fairy Dust",
+            "id": "39f1-fe59-d81f-d51b",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Iron Mind",
+            "id": "642d-fe47-cbb1-6a71",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Construct Oil",
+            "id": "78f9-4652-d378-ed3e",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Elixir of the Chameleon",
+            "id": "8dfe-d5af-d82b-0787",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Bottle of Burrowing",
+            "id": "f3f9-8c24-2f34-0522",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Fire Breath",
+            "id": "2370-90e5-bac7-9d58",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Poison",
+            "id": "6019-02b0-7cf0-4b7a",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Preservation",
+            "id": "cc96-7e08-15c6-5596",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Greater Potions",
+        "id": "4cfd-2a9f-5b2f-2455",
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "Cordial of Empowerment",
+            "id": "bbf6-52cd-80a3-3201",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Shrinking Potion",
+            "id": "24a5-ddb5-f820-69bd",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Shatterstar Draught",
+            "id": "9f3f-b1d7-2008-8c5b",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Restoration",
+            "id": "504b-e50e-1621-1ea6",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Ethereal Vacuum",
+            "id": "e06e-6505-3062-92de",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Bottle of Darkness",
+            "id": "398f-25c4-3e54-4eab",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Potion of Invulnerability",
+            "id": "4edb-b8c0-102a-89f1",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Bottle of Null",
+            "id": "19b7-71d5-7aca-9559",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Elixir of Life",
+            "id": "e982-1f7a-a939-77cf",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          },
+          {
+            "name": "Bottle of Dreams and Nightmares",
+            "id": "7167-4f85-33fe-cf2e",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Equipment",
+        "id": "d295-66a3-a20e-175f",
+        "collapsible": true,
+        "comment": "Soldiers",
+        "hidden": false,
+        "constraints": [{"id": "5c0b-5cae-99a3-225f", "field": "002c-4fdb-9046-f296", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Lesser Potions",
+            "id": "c3de-afce-b3db-a957",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "169e-2929-f4e4-177a",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Greater Potions",
+            "id": "2f07-fe70-5291-40f0",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "4cfd-2a9f-5b2f-2455",
+            "type": "selectionEntryGroup"
           }
         ]
       }
