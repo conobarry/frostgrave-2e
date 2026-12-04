@@ -112,6 +112,13 @@
         "kind": "ability",
         "sortIndex": 7,
         "characteristicTypes": [{"name": "Description", "id": "15c1-2bd7-8969-1787", "kind": "longText"}]
+      },
+      {
+        "name": "Potion",
+        "id": "0127-bc02-27f7-8c51",
+        "hidden": false,
+        "kind": "ability",
+        "characteristicTypes": [{"name": "Effect", "id": "ca9c-e7ed-7857-f444", "kind": "longText"}]
       }
     ],
     "publications": [{"name": "Frostgrave Second Edition", "id": "aa94-68df-16ee-0a61", "hidden": false, "publicationDate": "2020"}],
@@ -1884,13 +1891,13 @@
         "hidden": false,
         "page": "91",
         "publicationId": "aa94-68df-16ee-0a61",
-        "typeId": "a840-c2a0-07a3-a042",
-        "typeName": "Item",
+        "typeId": "0127-bc02-27f7-8c51",
+        "typeName": "Potion",
         "characteristics": [
           {
-            "name": "Description",
+            "name": "Effect",
             "$text": "This potion restores up to 5 lost points of Health. It may not take a figure above its normal starting Health.",
-            "typeId": "2846-903c-eed1-adee"
+            "typeId": "ca9c-e7ed-7857-f444"
           }
         ]
       },
@@ -8016,6 +8023,28 @@
             "typeId": "3908-0411-0ad8-8f19"
           }
         ]
+      },
+      {
+        "name": "Cordial of Clearsight",
+        "id": "fdd6-95a2-3580-a3cf",
+        "hidden": false,
+        "typeId": "0127-bc02-27f7-8c51",
+        "typeName": "Potion",
+        "characteristics": [
+          {
+            "name": "Effect",
+            "$text": "A figure that drinks this potion ignores the effects of Beauty and Invisibility spells for the rest of the game. Furthermore, if this figure moves into combat with an Illusionary Soldier, the Illusionary Soldier is immediately removed from the table. ",
+            "typeId": "ca9c-e7ed-7857-f444"
+          }
+        ]
+      },
+      {
+        "name": "Potion of Teleportation",
+        "id": "81fe-8b18-a7e8-9ea7",
+        "hidden": false,
+        "typeId": "0127-bc02-27f7-8c51",
+        "typeName": "Potion",
+        "characteristics": [{"name": "Effect", "$text": "A figure that drinks this potion is treated as though it had just cast the Teleport spell.", "typeId": "ca9c-e7ed-7857-f444"}]
       }
     ],
     "sharedRules": [
@@ -8635,7 +8664,6 @@
       {
         "name": "Spells",
         "id": "44bb-ed77-f0d4-e529",
-        "collapsible": true,
         "hidden": false,
         "entryLinks": [
           {"name": "Witch Spells", "id": "53a5-0698-e92f-9ed1", "hidden": false, "import": true, "targetId": "73ee-9411-f6e4-39bc", "type": "selectionEntryGroup"},
@@ -9039,7 +9067,8 @@
             "sortIndex": 5,
             "targetId": "4cfd-2a9f-5b2f-2455",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Magic Items", "id": "0abd-cbb6-a61b-2dda", "hidden": false, "import": true, "targetId": "c369-46b7-e51f-d3a0", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -10191,7 +10220,8 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}],
+            "infoLinks": [{"name": "Potion of Teleportation", "id": "7d3f-3e1c-cb2d-335e", "hidden": false, "targetId": "81fe-8b18-a7e8-9ea7", "type": "profile"}]
           },
           {
             "name": "Potion of Invisibility",
@@ -10231,7 +10261,8 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}],
+            "infoLinks": [{"name": "Cordial of Clearsight", "id": "fce5-a9d4-f715-9143", "hidden": false, "targetId": "fdd6-95a2-3580-a3cf", "type": "profile"}]
           },
           {
             "name": "Philtre of Fairy Dust",
@@ -10393,7 +10424,10 @@
         "collapsible": true,
         "comment": "Soldiers",
         "hidden": false,
-        "constraints": [{"id": "5c0b-5cae-99a3-225f", "field": "002c-4fdb-9046-f296", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "constraints": [
+          {"id": "5c0b-5cae-99a3-225f", "field": "002c-4fdb-9046-f296", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "29d4-f42c-9c45-dac3", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
         "entryLinks": [
           {
             "name": "Lesser Potions",
@@ -10412,6 +10446,33 @@
             "sortIndex": 2,
             "targetId": "4cfd-2a9f-5b2f-2455",
             "type": "selectionEntryGroup"
+          },
+          {"name": "Magic Items", "id": "0718-954d-8e23-046d", "hidden": false, "import": true, "targetId": "c369-46b7-e51f-d3a0", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Magic Items",
+        "id": "c369-46b7-e51f-d3a0",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "Gloves of Strength",
+            "id": "c919-407c-3c8a-517f",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 1}],
+            "profiles": [
+              {
+                "name": "Gloves of Strength",
+                "id": "61b3-bb6d-f394-89f7",
+                "hidden": false,
+                "typeId": "a840-c2a0-07a3-a042",
+                "typeName": "Item",
+                "characteristics": [{"name": "Description", "$text": "The wearer gains a +1 damage modifier on all successful hand-to-hand attacks.", "typeId": "2846-903c-eed1-adee"}]
+              }
+            ]
           }
         ]
       }
