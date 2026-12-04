@@ -73,7 +73,255 @@
       {"name": "Games", "id": "a81d-3454-7652-6321", "hidden": false, "import": true, "targetId": "41e3-0078-7eb7-e70b", "type": "selectionEntry"},
       {"name": "Show Campaign", "id": "2f68-de1a-411b-be06", "hidden": false, "import": true, "targetId": "6779-5a12-5430-0683", "type": "selectionEntry"}
     ],
-    "profileTypes": [{"name": "Injury", "id": "3765-1a88-249c-c438", "hidden": false, "characteristicTypes": [{"name": "Description", "id": "cbfc-30ca-67ac-436d"}]}],
+    "profileTypes": [
+      {"name": "Injury", "id": "3765-1a88-249c-c438", "hidden": false, "characteristicTypes": [{"name": "Description", "id": "cbfc-30ca-67ac-436d"}]},
+      {
+        "name": "Base",
+        "id": "ff37-2a9e-fb15-36f4",
+        "hidden": false,
+        "kind": "ability",
+        "characteristicTypes": [{"name": "Effects", "id": "d587-a876-0d8f-2baa", "kind": "longText"}]
+      },
+      {
+        "name": "Resource",
+        "id": "517e-96a8-b570-85b9",
+        "hidden": false,
+        "kind": "ability",
+        "characteristicTypes": [{"name": "Effects", "id": "b751-e786-a9df-a225", "kind": "longText"}]
+      }
+    ],
+    "sharedProfiles": [
+      {
+        "name": "Inn",
+        "id": "6746-3980-e58b-f72b",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "This old inn has plenty of room to house soldiers and their gear. The wizard may keep an extra soldier in their warband. This soldier can be a specialist. However, this extra soldier cannot be used in a game and must remain in the base. Even with an inn, a wizard is still limited to eight soldiers in a game, with a maximum of four specialists. The wizard may change which soldier is left in the inn each game, which is useful if a soldier must miss a game due to injury",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Temple",
+        "id": "ef1e-5aae-4d48-410e",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "The ruins of this once-holy building still project an aura of calm. Spellcasters receive a +3 bonus to any castings of Miraculous Cure. Furthermore, roll a die after each game: on a 16+ they gain a free potion of healing (page 91).",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Crypt",
+        "id": "c8a1-66cd-1c45-9b3e",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "It’s not the most comfortable place to sleep, but it is full of ‘supplies’. Spellcasters receive a +2 bonus on all Raise Zombie and Animate Skull spells, regardless if the spell is cast during a game or Out of Game.",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Tower",
+        "id": "b3ce-4897-9efc-c0f6",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "This half-ruined spire allows the wizard to get closer to the heavens and to clear their mind. The tower grants a +2 bonus to all Casting Rolls for Reveal Secret and Awareness.",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Treasury",
+        "id": "b0ca-5f24-a704-8d5f",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "This treasury has remained relatively untouched and many of its vaults are still sealed. After each game, the warband may attempt to open a vault. Roll one die. If the result is 2–16 add that many gold crowns to the warband’s treasury. If a 17–18 is rolled, add 100gc to that number. If a 19–20 is rolled, the warband finds a treasure – determine the nature of this treasure in the same way as rolling for a treasure token secured during a game. ",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Brewery",
+        "id": "3bb2-0b55-b8c6-b847",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "There is still some life left in those old casks, and the warband takes full advantage. All soldiers start each game with +1 Will. Furthermore, the warband gains an additional 20gc after each game through the sale of excess stock.",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Library",
+        "id": "e514-58fc-e051-e30b",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "This is one of the many libraries scattered throughout the city. The volumes contained within this one have fallen to the ravages of weather and time. A few valuable texts have survived, however. After each game the warband may roll one die. On a 15–18, they find a random scroll. On a 19–20 they discover a random grimoire.",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Laboratory",
+        "id": "ad63-b2ed-09f8-b277",
+        "hidden": false,
+        "typeId": "ff37-2a9e-fb15-36f4",
+        "typeName": "Base",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "A mostly intact residence of a wizard from long ago. It is still filled with their notes and experiments. A wizard gains 20 experience points after each game from what they learn in the house. This does not count against the 300 experience point maximum for each game.",
+            "typeId": "d587-a876-0d8f-2baa"
+          }
+        ]
+      },
+      {
+        "name": "Kennel",
+        "id": "7e4e-7f4c-7d43-68cc",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "Allows a wizard to keep one war hound or wolf (Animal Companion) in their warband above their normal soldier limit. Thus, a wizard may bring eight soldiers plus one war hound/wolf to each game.",
+            "typeId": "b751-e786-a9df-a225"
+          }
+        ]
+      },
+      {
+        "name": "Giant Cauldron",
+        "id": "af93-e305-3f04-fd97",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [{"name": "Effects", "$text": "Confers a +1 to Casting Rolls for Brew Potion.", "typeId": "b751-e786-a9df-a225"}]
+      },
+      {
+        "name": "Enchanter's Workshop",
+        "id": "02d1-caef-26ba-8907",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [{"name": "Effects", "$text": "Confers a +1 to Casting Rolls for Animate Construct and Embed Enchantment.", "typeId": "b751-e786-a9df-a225"}]
+      },
+      {
+        "name": "Crystal Ball",
+        "id": "7215-06a7-6ea5-8e57",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [{"name": "Effects", "$text": "Confers a +1 to Casting Rolls for Reveal Secret.", "typeId": "b751-e786-a9df-a225"}]
+      },
+      {
+        "name": "Scriptorium",
+        "id": "708e-4713-1b42-aac6",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [{"name": "Effects", "$text": "Confers a +1 to Casting Rolls for Write Scroll.", "typeId": "b751-e786-a9df-a225"}]
+      },
+      {
+        "name": "Celestial Telescope",
+        "id": "2c26-c975-cb31-5301",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "Aids the wizard in divining the future. Once per game, they may add +5 to an Initiative Roll before the dice have been rolled.",
+            "typeId": "b751-e786-a9df-a225"
+          }
+        ]
+      },
+      {
+        "name": "Summoning Circle",
+        "id": "d099-998d-5b81-3369",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "A summoning circle allows the wizard to attempt to summon a demon before a game, effectively adding an Out of Game (B) option to the Summon Demon and Control Demon spells (see pages 133 and 116). The wizard first attempts to cast Summon Demon, followed by Control Demon. If both spells are successful, a demon joins the warband as a temporary member per the rules for Summon Demon. This demon does not count towards the warband’s maximum size. The wizard may not cast Control Demon or Summon Demon while this demon is in play.",
+            "typeId": "b751-e786-a9df-a225"
+          }
+        ]
+      },
+      {
+        "name": "Carrier Pigeons",
+        "id": "2f89-c00f-aac9-aaf9",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "Carrier pigeons allow a wizard to more easily get messages to their agents outside Frostgrave. Soldiers hired by the wizard cost 10gc less.",
+            "typeId": "b751-e786-a9df-a225"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Candle",
+        "id": "5eaa-9aed-7143-cd00",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [{"name": "Effects", "$text": "", "typeId": "b751-e786-a9df-a225"}]
+      },
+      {
+        "name": "Summoning Candle",
+        "id": "6492-c615-8fd0-09a2",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [{"name": "Effects", "$text": "Confers a +1 to Casting Rolls for Control Demon spells cast Out of Game.", "typeId": "b751-e786-a9df-a225"}]
+      },
+      {
+        "name": "Sarcophagus of Healing",
+        "id": "da77-c350-cfe3-546f",
+        "hidden": false,
+        "typeId": "517e-96a8-b570-85b9",
+        "typeName": "Resource",
+        "characteristics": [
+          {
+            "name": "Effects",
+            "$text": "The wizard does not have to miss a game, or pay a fee, when they are Badly Wounded, and pays 10gc less if they have any Niggling Injuries.",
+            "typeId": "b751-e786-a9df-a225"
+          }
+        ]
+      }
+    ],
     "sharedSelectionEntries": [
       {
         "name": "Base",
@@ -377,14 +625,78 @@
         "hidden": false,
         "constraints": [{"id": "9f1c-2b48-9e24-6178", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "selectionEntries": [
-          {"name": "Inn", "id": "fc9e-ecb1-a196-6b7f", "hidden": false, "import": true, "type": "upgrade"},
-          {"name": "Temple", "id": "8132-13d3-f137-8cc8", "hidden": false, "import": true, "type": "upgrade"},
-          {"name": "Crypt", "id": "b843-d70b-0130-74be", "hidden": false, "import": true, "type": "upgrade"},
-          {"name": "Tower", "id": "5d9a-ec7a-e7b5-87af", "hidden": false, "import": true, "type": "upgrade"},
-          {"name": "Treasury", "id": "9114-1c8e-1af9-850d", "hidden": false, "import": true, "type": "upgrade"},
-          {"name": "Brewery", "id": "ec2d-35f2-2515-42b3", "hidden": false, "import": true, "type": "upgrade"},
-          {"name": "Library", "id": "adf6-b807-1d42-22d7", "hidden": false, "import": true, "type": "upgrade"},
-          {"name": "Laboratory", "id": "b13b-8add-d0e2-5c5f", "hidden": false, "import": true, "type": "upgrade"}
+          {
+            "name": "Inn",
+            "id": "fc9e-ecb1-a196-6b7f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Inn", "id": "2438-3315-62ff-8518", "hidden": false, "targetId": "6746-3980-e58b-f72b", "type": "profile"}]
+          },
+          {
+            "name": "Temple",
+            "id": "8132-13d3-f137-8cc8",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Temple", "id": "6952-ae00-d95b-58d3", "hidden": false, "targetId": "ef1e-5aae-4d48-410e", "type": "profile"}]
+          },
+          {
+            "name": "Crypt",
+            "id": "b843-d70b-0130-74be",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Crypt", "id": "d6ab-cf23-de7f-d4e5", "hidden": false, "targetId": "c8a1-66cd-1c45-9b3e", "type": "profile"}]
+          },
+          {
+            "name": "Tower",
+            "id": "5d9a-ec7a-e7b5-87af",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Tower", "id": "4415-a0eb-cc69-35f5", "hidden": false, "targetId": "b3ce-4897-9efc-c0f6", "type": "profile"}]
+          },
+          {
+            "name": "Treasury",
+            "id": "9114-1c8e-1af9-850d",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Treasury", "id": "5c52-434d-8647-2ab9", "hidden": false, "targetId": "b0ca-5f24-a704-8d5f", "type": "profile"}]
+          },
+          {
+            "name": "Brewery",
+            "id": "ec2d-35f2-2515-42b3",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Brewery", "id": "6ea8-b7fd-ced4-22a1", "hidden": false, "targetId": "3bb2-0b55-b8c6-b847", "type": "profile"}]
+          },
+          {
+            "name": "Library",
+            "id": "adf6-b807-1d42-22d7",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 7,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Library", "id": "45eb-2398-129b-4741", "hidden": false, "targetId": "e514-58fc-e051-e30b", "type": "profile"}]
+          },
+          {
+            "name": "Laboratory",
+            "id": "b13b-8add-d0e2-5c5f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 8,
+            "type": "upgrade",
+            "infoLinks": [{"name": "Laboratory", "id": "bb17-39be-429f-8c46", "hidden": false, "targetId": "ad63-b2ed-09f8-b277", "type": "profile"}]
+          }
         ]
       },
       {
@@ -398,99 +710,121 @@
             "id": "5ad4-8d46-f1b4-0cb1",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "type": "upgrade",
             "constraints": [{"id": "56ea-dc2f-3b85-a3b7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 400}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 400}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Kennel", "id": "0c17-8e43-41c9-d275", "hidden": false, "targetId": "7e4e-7f4c-7d43-68cc", "type": "profile"}]
           },
           {
             "name": "Giant Cauldron",
             "id": "cecb-ff16-7c85-6891",
             "hidden": false,
             "import": true,
+            "sortIndex": 2,
             "type": "upgrade",
             "constraints": [{"id": "e956-4773-cd6c-ea2b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 250}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 250}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Giant Cauldron", "id": "b330-0c9e-aa15-5054", "hidden": false, "targetId": "af93-e305-3f04-fd97", "type": "profile"}]
           },
           {
             "name": "Enchanter's Workshop",
             "id": "c169-fe12-0884-9cd5",
             "hidden": false,
             "import": true,
+            "sortIndex": 3,
             "type": "upgrade",
             "constraints": [{"id": "e456-f4ef-0309-fae3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 400}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 400}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Enchanter's Workshop", "id": "7aa4-e947-8d79-c7ea", "hidden": false, "targetId": "02d1-caef-26ba-8907", "type": "profile"}]
           },
           {
             "name": "Crystal Ball",
             "id": "8d76-7ea4-b004-374c",
             "hidden": false,
             "import": true,
+            "sortIndex": 4,
             "type": "upgrade",
             "constraints": [{"id": "6217-2772-8223-64d4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 250}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 250}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Crystal Ball", "id": "bd2d-3465-132e-6283", "hidden": false, "targetId": "7215-06a7-6ea5-8e57", "type": "profile"}]
           },
           {
             "name": "Scriptorium",
             "id": "55de-6e10-ba9a-fd45",
             "hidden": false,
             "import": true,
+            "sortIndex": 5,
             "type": "upgrade",
             "constraints": [{"id": "00d1-63bc-e04f-03b9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 200}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 200}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Scriptorium", "id": "ff4f-7771-42d3-7a38", "hidden": false, "targetId": "708e-4713-1b42-aac6", "type": "profile"}]
           },
           {
             "name": "Celestial Telescope",
             "id": "7551-2375-0d1a-67ed",
             "hidden": false,
             "import": true,
+            "sortIndex": 6,
             "type": "upgrade",
             "constraints": [{"id": "76c8-9471-c121-46a7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 250}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 250}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Celestial Telescope", "id": "9890-0aa4-ea51-9b73", "hidden": false, "targetId": "2c26-c975-cb31-5301", "type": "profile"}]
           },
           {
             "name": "Summoning Circle",
             "id": "f25e-1c3a-57ed-c9bc",
             "hidden": false,
             "import": true,
+            "sortIndex": 7,
             "type": "upgrade",
             "constraints": [{"id": "8d34-54bb-93f1-dd69", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 300}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 300}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Summoning Circle", "id": "095e-2dcb-c927-1c42", "hidden": false, "targetId": "d099-998d-5b81-3369", "type": "profile"}]
           },
           {
             "name": "Carrier Pigeons",
             "id": "57ca-067c-f5c6-a312",
             "hidden": false,
             "import": true,
+            "sortIndex": 8,
             "type": "upgrade",
             "constraints": [{"id": "c48b-2dd9-17e9-f267", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 50}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 50}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Carrier Pigeons", "id": "9274-4844-b65f-fe69", "hidden": false, "targetId": "2f89-c00f-aac9-aaf9", "type": "profile"}]
           },
           {
             "name": "Arcane Candle",
             "id": "e4d2-8ad7-ec75-97d4",
             "hidden": false,
             "import": true,
+            "sortIndex": 9,
             "type": "upgrade",
             "constraints": [{"id": "e4ad-1b98-3abb-0398", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 100}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 100}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Arcane Candle", "id": "6d5e-a180-4585-08ff", "hidden": false, "targetId": "5eaa-9aed-7143-cd00", "type": "profile"}]
           },
           {
             "name": "Summoning Candle",
             "id": "38ff-e96c-15a7-261c",
             "hidden": false,
             "import": true,
+            "sortIndex": 10,
             "type": "upgrade",
             "constraints": [{"id": "4999-00ee-2b54-717b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 100}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 100}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Summoning Candle", "id": "475a-96e1-c584-5d37", "hidden": false, "targetId": "6492-c615-8fd0-09a2", "type": "profile"}]
           },
           {
             "name": "Sarcophagus of Healing",
             "id": "5ab3-7ee5-becf-270f",
             "hidden": false,
             "import": true,
+            "sortIndex": 11,
             "type": "upgrade",
             "constraints": [{"id": "6bbf-06f5-a69f-e007", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 300}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
+            "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 300}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}],
+            "infoLinks": [{"name": "Sarcophagus of Healing", "id": "2360-64eb-0f74-49cd", "hidden": false, "targetId": "da77-c350-cfe3-546f", "type": "profile"}]
           }
         ]
       },
