@@ -861,7 +861,7 @@
             "id": "c201-c34f-8e89-5954",
             "hidden": false,
             "import": true,
-            "sortIndex": 2,
+            "sortIndex": 1,
             "type": "upgrade",
             "costs": [
               {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
@@ -893,7 +893,7 @@
             "id": "8f7e-c3e7-f9fb-3aaa",
             "hidden": false,
             "import": true,
-            "sortIndex": 1,
+            "sortIndex": 2,
             "type": "upgrade",
             "costs": [
               {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
@@ -971,7 +971,7 @@
             "id": "1752-2a2d-679b-0168",
             "hidden": false,
             "import": true,
-            "sortIndex": 2,
+            "sortIndex": 1,
             "type": "upgrade",
             "costs": [
               {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
@@ -984,7 +984,7 @@
             "id": "9635-656d-e84f-a1ca",
             "hidden": false,
             "import": true,
-            "sortIndex": 1,
+            "sortIndex": 2,
             "type": "upgrade",
             "costs": [
               {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
