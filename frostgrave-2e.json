@@ -8010,6 +8010,7 @@
       {
         "name": "Power Word",
         "id": "36ae-5134-71bc-db04",
+        "comment": "Sigilist",
         "hidden": false,
         "typeId": "887f-afd0-0d61-f14b",
         "typeName": "Spell",
@@ -8021,6 +8022,150 @@
             "name": "Description",
             "$text": "This spell draws a bright rune of power in the sky. The spellcaster may pick one spell for the Power Word to affect. All rolls to cast that particular spell are at +3 for every spellcaster for the rest of the game. A spellcaster may only have one Power Word spell in effect at a time. Only one Power Word can be active for each specific target spell at one time.",
             "typeId": "3908-0411-0ad8-8f19"
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Aligned",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 2,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b1d0-ff36-b47b-f18a",
+                    "childName": "Enchanter",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "06e5-e242-4624-09eb",
+                    "childName": "Illusionist",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8484-471a-ec04-0826",
+                    "childName": "Thaumaturge",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "comment": "Apprentice",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "8fff-2d5e-cbae-f80c",
+                "childName": "Apprentice",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "comment": "Neutral",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 4,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "b3e9-4955-6fe5-aecf",
+                    "childName": "Elementalist",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fffb-c3c3-7fbd-4092",
+                    "childName": "Witch",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4ebb-d6e2-fb24-f65e",
+                    "childName": "Soothsayer",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "81dc-342f-c6c4-ece6",
+                    "childName": "Chronomancer",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1622-4a14-5cb8-4cac",
+                    "childName": "Necromancer",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "comment": "Opposed",
+            "field": "58ac-2774-9f17-eabf",
+            "type": "increment",
+            "value": 6,
+            "conditions": [
+              {
+                "childId": "7f4c-5614-9dbe-5398",
+                "childName": "Summoner",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -8069,7 +8214,7 @@
         "id": "4198-0038-7d2f-251c",
         "description": "This creature does +2 damage.",
         "hidden": false,
-        "noindex": false,
+        "noindex": true,
         "page": "197",
         "publicationId": "aa94-68df-16ee-0a61"
       },
@@ -8132,7 +8277,7 @@
             "id": "e80c-97ba-623c-5d3b",
             "hidden": false,
             "import": true,
-            "sortIndex": 1,
+            "sortIndex": 2,
             "targetId": "b287-4a99-ff33-6c9c",
             "type": "selectionEntryGroup"
           },
@@ -8141,9 +8286,22 @@
             "id": "96cd-6bf2-7252-87e7",
             "hidden": false,
             "import": true,
-            "sortIndex": 2,
+            "sortIndex": 3,
             "targetId": "44bb-ed77-f0d4-e529",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Limit spells (for initial spell selection)",
+            "id": "ebff-b237-5ea7-d5d1",
+            "defaultAmount": "1",
+            "exportable": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "constraints": [{"id": "d838-54fb-1452-58fc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
           }
         ]
       },
@@ -8793,6 +8951,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "aaa1-36c8-91e7-77ee",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -8984,6 +9159,23 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "f275-5e17-366b-5e51",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
               }
             ]
           }
@@ -9220,6 +9412,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "d756-8ba1-d9c2-c74b",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -9229,6 +9438,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f965-8f3b-bd29-2666", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "infoLinks": [{"name": "Beauty", "id": "3c4c-0f91-68ac-68cc", "hidden": false, "targetId": "5d81-665c-aaf5-f6c8", "type": "profile"}]
           }
         ]
@@ -9346,6 +9556,23 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "9fae-f84e-596c-f3f1",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
               }
             ]
           }
@@ -9466,6 +9693,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "40b1-5d16-1bcd-5ba1",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -9496,7 +9740,7 @@
           {
             "field": "4353-be7f-a0e2-c0d3",
             "type": "set",
-            "value": 2,
+            "value": 1,
             "conditionGroups": [
               {
                 "type": "or",
@@ -9584,6 +9828,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "4353-be7f-a0e2-c0d3",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -9593,6 +9854,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "d0d9-2def-a599-613c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "infoLinks": [{"name": "Steal Health", "id": "b905-376f-b26c-218a", "hidden": false, "targetId": "4cef-40ca-06a9-5d93", "type": "profile"}]
           },
           {
@@ -9601,6 +9863,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "d8d7-13b2-74f2-82c6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "infoLinks": [{"name": "Bone Dart", "id": "c9d4-e330-eff4-98bb", "hidden": false, "targetId": "1add-c731-bc47-1046", "type": "profile"}]
           }
         ]
@@ -9720,6 +9983,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "ffc8-0795-5998-7fd4",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -9729,6 +10009,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "9030-9fb9-a1f1-5df4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "infoLinks": [{"name": "Write Scroll", "id": "6d71-a8f9-eb7f-6235", "hidden": false, "targetId": "49c0-2297-a38a-2146", "type": "profile"}]
           },
           {
@@ -9737,6 +10018,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "b211-9ba0-c971-a83d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "infoLinks": [
               {"name": "Power Word", "id": "9448-06e8-ab99-f1f1", "hidden": false, "targetId": "36ae-5134-71bc-db04", "type": "profile"},
               {"name": "Area Effect", "id": "8249-a428-1c7e-4ad1", "hidden": false, "targetId": "3827-a4e8-3d26-4ba9", "type": "rule"}
@@ -9859,6 +10141,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "f334-cf22-9dcf-7e68",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -9977,6 +10276,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "16a0-da3f-3c67-cede",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -9986,6 +10302,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "4ac1-d31f-e27e-2357", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "infoLinks": [{"name": "Telekinesis", "id": "d194-67c3-4a77-c054", "hidden": false, "targetId": "caf9-989c-2264-42c1", "type": "profile"}]
           }
         ]
@@ -10103,6 +10420,23 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "28ca-fadd-35fd-5c3e",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "ebff-b237-5ea7-d5d1",
+                "childName": "Limit spells (for initial spell selection)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "f819-eb35-37f4-11df",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
               }
             ]
           }
