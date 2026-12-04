@@ -10122,6 +10122,7 @@
       {
         "name": "Lesser Potions",
         "id": "169e-2929-f4e4-177a",
+        "collapsible": true,
         "hidden": false,
         "selectionEntries": [
           {
@@ -10267,6 +10268,7 @@
       {
         "name": "Greater Potions",
         "id": "4cfd-2a9f-5b2f-2455",
+        "collapsible": true,
         "hidden": false,
         "selectionEntries": [
           {

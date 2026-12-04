@@ -96,12 +96,33 @@
         "type": "upgrade",
         "categoryLinks": [{"name": "Campaign", "id": "14af-0ba8-2012-370e", "hidden": false, "primary": true, "targetId": "2921-b7da-80b7-3bbc"}],
         "constraints": [{"id": "11f4-b8ae-c823-bdaf", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Lesser Potions",
+            "id": "3c19-3873-9869-c8d0",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "169e-2929-f4e4-177a",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Greater Potions",
+            "id": "c6f5-dd3d-6bff-dc83",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "4cfd-2a9f-5b2f-2455",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Gold Crowns",
             "id": "3065-6d41-7c1b-2766",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "type": "upgrade",
             "costs": [{"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 1}, {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0}]
           }
@@ -110,7 +131,7 @@
       {
         "name": "Games",
         "id": "41e3-0078-7eb7-e70b",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Campaign", "id": "368b-64b6-c0ce-6bfb", "hidden": false, "primary": true, "targetId": "2921-b7da-80b7-3bbc"}],
@@ -203,6 +224,23 @@
                       {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
                       {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0},
                       {"name": "Wizard Experience", "typeId": "a92e-f1c9-6aa7-8c9b", "value": 5}
+                    ]
+                  },
+                  {
+                    "name": "Additional Experience",
+                    "id": "4eb7-3a4b-7094-63fd",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "step": "1",
+                    "type": "upgrade",
+                    "costs": [
+                      {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
+                      {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0},
+                      {"name": "Wizard Exp", "typeId": "a92e-f1c9-6aa7-8c9b", "value": 1},
+                      {"name": "Wizard Level", "typeId": "9ea2-3385-d4da-a8b3", "value": 0},
+                      {"name": "Captain Exp", "typeId": "14af-599a-768c-f8e1", "value": 0},
+                      {"name": "Captain Level", "typeId": "b3df-034f-98cc-ccb3", "value": 0}
                     ]
                   }
                 ]
@@ -485,11 +523,11 @@
         ],
         "selectionEntries": [
           {
-            "name": "Captain Level",
+            "name": "Level",
             "id": "c201-c34f-8e89-5954",
             "hidden": false,
             "import": true,
-            "sortIndex": 1,
+            "sortIndex": 2,
             "type": "upgrade",
             "costs": [
               {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
@@ -505,6 +543,7 @@
             "id": "6c92-496c-8be4-9223",
             "hidden": false,
             "import": true,
+            "sortIndex": 4,
             "type": "upgrade",
             "costs": [
               {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
@@ -514,6 +553,22 @@
               {"name": "Captain Experience", "typeId": "14af-599a-768c-f8e1", "value": 0},
               {"name": "Captain Level", "typeId": "b3df-034f-98cc-ccb3", "value": 1}
             ]
+          },
+          {
+            "name": "Experience",
+            "id": "8f7e-c3e7-f9fb-3aaa",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "costs": [
+              {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
+              {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0},
+              {"name": "Wizard Exp", "typeId": "a92e-f1c9-6aa7-8c9b", "value": 0},
+              {"name": "Wizard Level", "typeId": "9ea2-3385-d4da-a8b3", "value": 0},
+              {"name": "Captain Exp", "typeId": "14af-599a-768c-f8e1", "value": 1},
+              {"name": "Captain Level", "typeId": "b3df-034f-98cc-ccb3", "value": 0}
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -521,7 +576,7 @@
             "name": "Stat Improvements",
             "id": "075b-36c8-3298-6db0",
             "hidden": false,
-            "sortIndex": 2,
+            "sortIndex": 3,
             "entryLinks": [
               {
                 "name": "+1 Health",
@@ -578,8 +633,21 @@
         ],
         "selectionEntries": [
           {
-            "name": "Wizard Level",
+            "name": "Level",
             "id": "1752-2a2d-679b-0168",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "type": "upgrade",
+            "costs": [
+              {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
+              {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0},
+              {"name": "Wizard Experience", "typeId": "a92e-f1c9-6aa7-8c9b", "value": -100}
+            ]
+          },
+          {
+            "name": "Experience",
+            "id": "9635-656d-e84f-a1ca",
             "hidden": false,
             "import": true,
             "sortIndex": 1,
@@ -587,7 +655,10 @@
             "costs": [
               {"name": "gc", "typeId": "8af7-6c9e-2277-7dc1", "value": 0},
               {"name": "Slots", "typeId": "002c-4fdb-9046-f296", "value": 0},
-              {"name": "Wizard Experience", "typeId": "a92e-f1c9-6aa7-8c9b", "value": -100}
+              {"name": "Wizard Exp", "typeId": "a92e-f1c9-6aa7-8c9b", "value": 1},
+              {"name": "Wizard Level", "typeId": "9ea2-3385-d4da-a8b3", "value": 0},
+              {"name": "Captain Exp", "typeId": "14af-599a-768c-f8e1", "value": 0},
+              {"name": "Captain Level", "typeId": "b3df-034f-98cc-ccb3", "value": 0}
             ]
           }
         ],
@@ -596,7 +667,7 @@
             "name": "Stat Improvements",
             "id": "eecd-5d77-2383-921f",
             "hidden": false,
-            "sortIndex": 2,
+            "sortIndex": 3,
             "entryLinks": [
               {
                 "name": "+1 Fight",
@@ -648,7 +719,7 @@
             "name": "Spell Improvements",
             "id": "8d8d-bb44-a0b9-0caa",
             "hidden": false,
-            "sortIndex": 3,
+            "sortIndex": 4,
             "selectionEntries": [
               {
                 "name": "Spell Improvement",
