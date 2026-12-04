@@ -7999,6 +7999,23 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Power Word",
+        "id": "36ae-5134-71bc-db04",
+        "hidden": false,
+        "typeId": "887f-afd0-0d61-f14b",
+        "typeName": "Spell",
+        "characteristics": [
+          {"name": "School", "$text": "Sigilist", "typeId": "a306-e756-4210-68eb"},
+          {"name": "Casting Number", "$text": "14 / 16", "typeId": "58ac-2774-9f17-eabf"},
+          {"name": "Category", "$text": "Area Effect", "typeId": "8812-f09a-8aef-84dc"},
+          {
+            "name": "Description",
+            "$text": "This spell draws a bright rune of power in the sky. The spellcaster may pick one spell for the Power Word to affect. All rolls to cast that particular spell are at +3 for every spellcaster for the rest of the game. A spellcaster may only have one Power Word spell in effect at a time. Only one Power Word can be active for each specific target spell at one time.",
+            "typeId": "3908-0411-0ad8-8f19"
+          }
+        ]
       }
     ],
     "sharedRules": [
@@ -8063,6 +8080,12 @@
         "name": "Demon",
         "id": "3d91-4ed4-f8df-3ed2",
         "description": "All attacks made by this creature count as magic attacks. This creature is immune to poison. Demons can pick up and carry treasure tokens but have no item slots.",
+        "hidden": false
+      },
+      {
+        "name": "Area Effect",
+        "id": "3827-a4e8-3d26-4ba9",
+        "description": "These spells affect a given area. In some cases, this will be the area within a certain distance of a target point, in others, the spell will affect the whole table. Each spell will state the specific area it affects. For Area Effect spells that generate an attack, make a separate attack roll against each target.",
         "hidden": false
       }
     ],
@@ -9678,6 +9701,17 @@
             "import": true,
             "type": "upgrade",
             "infoLinks": [{"name": "Write Scroll", "id": "6d71-a8f9-eb7f-6235", "hidden": false, "targetId": "49c0-2297-a38a-2146", "type": "profile"}]
+          },
+          {
+            "name": "Power Word",
+            "id": "28c9-474b-b258-559a",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "infoLinks": [
+              {"name": "Power Word", "id": "9448-06e8-ab99-f1f1", "hidden": false, "targetId": "36ae-5134-71bc-db04", "type": "profile"},
+              {"name": "Area Effect", "id": "8249-a428-1c7e-4ad1", "hidden": false, "targetId": "3827-a4e8-3d26-4ba9", "type": "rule"}
+            ]
           }
         ]
       },
